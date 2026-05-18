@@ -1,0 +1,26 @@
+﻿{
+  "name": "mern-real-estate-platform",
+  "version": "1.0.0",
+  "description": "A full-stack MERN real estate platform with advanced filtering, image uploads, agent dashboard, map integration, and saved properties",
+  "main": "backend/server.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd client && npm run dev\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "real-estate",
+    "mern",
+    "react",
+    "node",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
